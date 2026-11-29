@@ -7,12 +7,17 @@ const PORTFOLIO_SUMMARY = `
 PROJECTS:
 - Bharat Inventory Manager AI — retail platform, Next.js/TypeScript/Supabase/Groq, RLS + Realtime + AI forecasting
 - ResumeAI — AI resume builder, Claude API + GitHub API, ATS scoring, JD keyword matching
-- Nyay Bharat — AI legal intelligence platform, Next.js/Supabase/Groq
+- Nyay Bharat — AI legal intelligence platform, Supabase/pgvector/Groq
+- Bharat AI Office — multi-agent orchestrator with 10 specialist agents, Next.js/Three.js/Supabase
+- NØVA — privacy-aware model routing agent, Next.js/NVIDIA NIM
+- Sudha Vatika — venue website, staff dashboard and Android apps, React/Supabase
+- Bharat AI Nexus — local-first assistant, FastAPI/Next.js/pgvector/Ollama/Groq
+- Janseva AI — civic platform, Next.js/Supabase/Groq
 - Bharat News AI — live AI news aggregator, Groq Llama 3.3
 - Thesis AI — AI research paper generator, React + Claude API
 - Bharat AI Assistant V1 — multi-LLM chatbot platform, OpenRouter + Vercel
-- Cybersecurity Threat Analysis — AWS anomaly detection, IsolationForest + RandomForest, FastAPI, Docker, CI/CD
-- Supermart Grocery Analytics — retail ML pipeline, 250K+ records, Streamlit, FastAPI
+- Cybersecurity Threat Analysis — AWS anomaly detection, IsolationForest + RandomForest, FastAPI, Streamlit
+- Supermart Grocery Analytics — sales analysis and linear regression on 9,994 order records
 - SENTIENT LENS — in-browser object detection, TensorFlow.js, voice I/O
 - Neon Air Draw Ultra PRO — gesture-controlled drawing canvas, MediaPipe
 - J.A.R.V.I.S. Agent System — voice AI assistant with face tracking, Groq/OpenRouter/TensorFlow.js
@@ -30,8 +35,10 @@ CERTIFICATIONS: 3x AWS (Generative AI, ML Engineer Associate, Prompt Engineering
 (JPMorgan Chase, HPE, Tata x2, Quantium, Deloitte Australia), Generative AI Fundamentals (Alison), IT Support,
 Generative AI Workshop (Kaggle & Google Colab).
 
-BACKGROUND: B.Tech CSE (Data Science) student at BBDITM, Lucknow. AI/ML developer, data scientist, full-stack
-engineer. Has shipped 15+ live, production-deployed projects.
+BACKGROUND: B.Tech CSE (Data Science) student at BBDITM, Lucknow, graduating 2028.
+
+HEADLINE: Applied AI Engineer (LLMs, AI agents, RAG).
+INTERNSHIP: Artificial Intelligence Intern, SWYNEX Technologies, Sep-Oct 2026 (remote, project-based).
 `;
 
 function setCors(req, res) {

@@ -22,7 +22,7 @@ const rules: Rule[] = [
   {
     test: /\b(project|work|built|build|portfolio)/i,
     reply: () =>
-      `He's shipped ${projects.length} production projects — including ${projects[0].name} (${projects[0].tagline}) and ${projects[4].name} (${projects[4].tagline}). Open the "Projects" window to see all of them.`,
+      `His portfolio shows ${projects.length} projects, including Bharat Inventory Manager AI, Bharat AI Office and Nyay Bharat. Open the "Projects" window to see all of them.`,
   },
   {
     test: /\b(certif|aws|credential)/i,

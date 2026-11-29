@@ -1,38 +1,13 @@
 'use client';
 
-import { useContext } from 'react';
-import { motion } from 'framer-motion';
 import { Mail, MapPin, GraduationCap } from 'lucide-react';
-import { expertise, profile, skills } from '@/lib/portfolioData';
-import { Reveal, RevealItem, WindowScrollContext } from '@/components/os/Reveal';
+import { focusAreas, internships, profile, skills } from '@/lib/portfolioData';
+import { Reveal, RevealItem } from '@/components/os/Reveal';
 
 const AI_GRADIENT = 'linear-gradient(90deg, #ff9f0a, #ff375f, #bf5af2, #0a84ff, #64d2ff)';
 
 function SectionTitle({ children }: { children: React.ReactNode }) {
   return <h3 className="mb-2 px-1 text-[13px] font-semibold text-white/50">{children}</h3>;
-}
-
-/** Bar fills (via scaleX, not width) the first time it scrolls into view. */
-function ExpertiseBar({ label, percent, index }: { label: string; percent: number; index: number }) {
-  const root = useContext(WindowScrollContext);
-  return (
-    <div className="px-3.5 py-2.5">
-      <div className="flex items-center justify-between text-[13px]">
-        <span className="text-white/90">{label}</span>
-        <span className="tabular-nums text-white/45">{percent}%</span>
-      </div>
-      <div className="mt-1.5 h-[5px] overflow-hidden rounded-full bg-white/10">
-        <motion.div
-          className="h-full origin-left rounded-full"
-          style={{ width: `${percent}%`, background: AI_GRADIENT }}
-          initial={{ scaleX: 0 }}
-          whileInView={{ scaleX: 1 }}
-          viewport={{ root: root ?? undefined, once: true, amount: 0.6 }}
-          transition={{ type: 'spring', stiffness: 90, damping: 20, delay: index * 0.05 }}
-        />
-      </div>
-    </div>
-  );
 }
 
 export function AboutMe() {
@@ -85,12 +60,30 @@ export function AboutMe() {
       </Reveal>
 
       <Reveal>
-        <SectionTitle>Core Expertise</SectionTitle>
-        <div className="divide-y divide-white/[0.07] overflow-hidden rounded-xl bg-white/[0.05] ring-[0.5px] ring-white/10">
-          {expertise.map((item, i) => (
-            <ExpertiseBar key={item.label} label={item.label} percent={item.percent} index={i} />
+        <SectionTitle>What I Build</SectionTitle>
+        <ul className="divide-y divide-white/[0.07] overflow-hidden rounded-xl bg-white/[0.05] ring-[0.5px] ring-white/10">
+          {focusAreas.map((area) => (
+            <li key={area.label} className="px-3.5 py-2.5">
+              <p className="text-[13px] font-semibold text-white/90">{area.label}</p>
+              <p className="text-[12px] text-white/55">{area.detail}</p>
+            </li>
           ))}
-        </div>
+        </ul>
+      </Reveal>
+
+      <Reveal>
+        <SectionTitle>Internship</SectionTitle>
+        {internships.map((job) => (
+          <div key={job.company} className="rounded-xl bg-white/[0.05] p-3.5 ring-[0.5px] ring-white/10">
+            <p className="text-[14px] font-semibold text-white">{job.role}</p>
+            <p className="text-[12px] text-white/55">{job.company} · {job.period} · {job.mode}</p>
+            <ul className="mt-2 list-disc space-y-1 pl-4 text-[12.5px] leading-relaxed text-white/75">
+              {job.points.map((point) => (
+                <li key={point}>{point}</li>
+              ))}
+            </ul>
+          </div>
+        ))}
       </Reveal>
 
       <div className="space-y-5">

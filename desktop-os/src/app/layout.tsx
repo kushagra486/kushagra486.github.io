@@ -24,15 +24,15 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
   title: "Kushagra OS — Desktop Portfolio",
   description:
-    "Kushagra Gupta's interactive desktop-OS-style portfolio — 15+ live AI/ML projects, an AI assistant, and a working desktop environment in the browser.",
+    "Kushagra Gupta's interactive desktop-OS-style portfolio — LLM, agent and RAG projects, an AI assistant, and a working desktop environment in the browser.",
   manifest: "/manifest.json",
   icons: {
     icon: [{ url: "/favicon.ico" }, { url: "/icon-192.png", sizes: "192x192", type: "image/png" }],
     apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
   },
   openGraph: {
-    title: "Kushagra Gupta — AI Engineer & Full-Stack Developer",
-    description: "An interactive desktop-OS-style portfolio with 15+ live AI/ML projects, an AI assistant, and more.",
+    title: "Kushagra Gupta — Applied AI Engineer",
+    description: "An interactive desktop-OS-style portfolio with LLM, agent and RAG projects, an AI assistant, and more.",
     url: SITE_URL,
     siteName: "Kushagra OS",
     type: "website",
@@ -41,8 +41,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kushagra Gupta — AI Engineer & Full-Stack Developer",
-    description: "An interactive desktop-OS-style portfolio with 15+ live AI/ML projects, an AI assistant, and more.",
+    title: "Kushagra Gupta — Applied AI Engineer",
+    description: "An interactive desktop-OS-style portfolio with LLM, agent and RAG projects, an AI assistant, and more.",
     images: [OG_IMAGE],
   },
 };
@@ -58,9 +58,9 @@ const personJsonLd = {
   "@type": "Person",
   name: "Kushagra Gupta",
   url: SITE_URL,
-  jobTitle: "AI Engineer / Data Scientist / Full-Stack Developer",
+  jobTitle: "Applied AI Engineer",
   description:
-    "AI/ML developer, data scientist, and full-stack engineer building and shipping production AI-powered applications.",
+    "Applied AI Engineer building LLM, AI agent and retrieval applications.",
   address: { "@type": "PostalAddress", addressLocality: "Prayagraj", addressRegion: "Uttar Pradesh", addressCountry: "IN" },
   alumniOf: {
     "@type": "CollegeOrUniversity",

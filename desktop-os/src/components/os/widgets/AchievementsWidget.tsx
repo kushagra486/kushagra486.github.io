@@ -8,7 +8,7 @@ export function AchievementsWidget() {
   const awsCerts = certifications.filter((c) => c.issuer.includes('AWS')).length;
 
   const stats = [
-    { label: 'Projects shipped', value: projects.length, onClick: () => openWindow('projects', 'Projects') },
+    { label: 'Projects', value: projects.length, onClick: () => openWindow('projects', 'Projects') },
     { label: 'Live apps', value: liveApps.length, onClick: () => openWindow('app-dashboard', 'Live Apps') },
     {
       label: 'Certifications',

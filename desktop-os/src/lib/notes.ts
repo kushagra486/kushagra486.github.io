@@ -31,10 +31,10 @@ I still use Claude and OpenAI where quality matters more than latency (ResumeAI'
   },
   {
     slug: 'shipping-fast',
-    title: 'Shipping 15+ projects as a student',
+    title: 'Shipping projects as a student',
     date: 'Jul 2026',
     tags: ['career'],
-    body: `Every project on this portfolio is live and deployed — not a local demo, not a "run npm install to see it." That was a deliberate rule I set for myself early on: if it isn't deployed, it doesn't count as done.
+    body: `I try to deploy what I build, not just run it as a local demo. My goal for each project is a link someone else can open; some are still repositories only.
 
 The practical effect is that I spend a lot of time on the boring 20% — CI, environment variables, CORS, free-tier hosting limits, Row-Level Security — because that's the part that separates "I built a thing" from "I shipped a thing." It's also the part that actually teaches you how production software fails.
 

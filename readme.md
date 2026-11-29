@@ -2,12 +2,12 @@
 
 <!-- CAPSULE HEADER -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:040810,30:0a1a2e,60:1B6B9A,100:00e5ff&height=240&section=header&text=Kushagra%20Gupta&fontSize=58&fontColor=edf4ff&fontAlignY=38&desc=AI%20Engineer%20%7C%20Data%20Scientist%20%7C%20Full-Stack%20Developer&descSize=19&descAlignY=58&descColor=b8c9db&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:040810,30:0a1a2e,60:1B6B9A,100:00e5ff&height=240&section=header&text=Kushagra%20Gupta&fontSize=58&fontColor=edf4ff&fontAlignY=38&desc=Applied%20AI%20Engineer%20%7C%20LLMs%2C%20AI%20Agents%20and%20RAG&descSize=19&descAlignY=58&descColor=b8c9db&animation=fadeIn" width="100%" />
 
 <!-- TYPING SVG -->
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=1000&color=00E5FF&center=true&vCenter=true&multiline=false&repeat=true&width=750&height=52&lines=Building+AI-powered+products+that+ship+%F0%9F%9A%80;Turning+raw+data+into+actionable+insights+%F0%9F%93%8A;Shipping+production+apps+on+free-tier+infra+%E2%9A%A1;Claude+API+%E2%80%A2+LLMs+%E2%80%A2+Computer+Vision+%E2%80%A2+Embedded+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=1000&color=00E5FF&center=true&vCenter=true&multiline=false&repeat=true&width=750&height=52&lines=Building+LLM+and+agent+applications;Retrieval+(RAG)+with+pgvector;Next.js+%E2%80%A2+Supabase+%E2%80%A2+Python" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -27,7 +27,6 @@
 ![Status](https://img.shields.io/badge/Status-Open_to_Opportunities-00ff94?style=flat-square&logo=checkmarx&logoColor=white)
 ![Auto-Update](https://img.shields.io/badge/Repo_List-Auto--Synced_Daily-00e5ff?style=flat-square)
 ![Student](https://img.shields.io/badge/B.Tech_CSE_(Data_Science)-BBDITM_Lucknow_•_2024–2028-ffb800?style=flat-square)
-![Certs](https://img.shields.io/badge/Certifications-12_Earned-b44aff?style=flat-square)
 
 </div>
 
@@ -35,25 +34,33 @@
 
 ## 👨‍💻 About Me
 
-```json
-{
-  "name": "Kushagra Gupta",
-  "role": "AI Engineer • Data Scientist • Full-Stack Developer",
-  "education": "B.Tech CSE (Data Science) @ BBDITM, Lucknow (2024–2028)",
-  "cgpa": { "sem1": 7.0, "sem2": 7.4 },
-  "location": "Prayagraj, Uttar Pradesh, India",
-  "certifications": 12,
-  "forage_simulations": 6,
-  "companies": ["JPMorgan Chase", "Quantium", "Tata", "Deloitte Australia", "HPE"],
-  "projects": "15+",
-  "focus": ["AI/ML", "Data Analytics", "LLM Integration", "Computer Vision"],
-  "currently_building": "AI-powered products with Claude API, Groq, LLMs & Next.js",
-  "superpower": "Shipping production apps using 100% free-tier infrastructure",
-  "portfolio": "kushagra486.github.io — an interactive desktop-OS-style portfolio"
-}
-```
+**Applied AI Engineer** and B.Tech CSE (Data Science) student at BBDITM, Lucknow (2024–2028). I build LLM, agent and retrieval applications and ship them as web products.
 
-I'm a results-driven developer who builds **AI-powered, data-driven applications end-to-end** — from raw data ingestion and ML modelling to production deployment on cloud infrastructure. My work spans LLM integration, computer vision, embedded systems, retail analytics, and developer tooling. Every project I build is deployed, live, and production-ready.
+📄 [Resume (1 page)](https://kushagra486.github.io/resume/Kushagra_Gupta_Resume.pdf) · 📋 [CV with graphs and flowcharts](https://kushagra486.github.io/resume/Kushagra_Gupta_CV.pdf)
+
+## 🎓 Internship
+
+**Artificial Intelligence Intern · SWYNEX Technologies** · Sep–Oct 2026 · remote, project-based
+- Designed a [retrieval-based FAQ Q&A system](https://github.com/kushagra486/SWYNEX-AI-Problem-Design) with a refusal path for unmatched questions.
+- Built the [intelligent-feature repository](https://github.com/kushagra486/SWYNEX-Intelligent-Feature): FastAPI + Next.js, Ollama-to-Groq routing, pgvector memory, tiered tool permissions.
+
+## 📊 Graphs and Flowcharts
+
+<img src="desktop-os/public/graphics/sdk-matrix.svg" alt="sdk matrix" width="100%" />
+
+<img src="desktop-os/public/graphics/chart-sdks.svg" alt="chart sdks" width="100%" />
+
+<img src="desktop-os/public/graphics/chart-languages.svg" alt="chart languages" width="100%" />
+
+<img src="desktop-os/public/graphics/flow-office.svg" alt="flow office" width="100%" />
+
+<img src="desktop-os/public/graphics/flow-inventory.svg" alt="flow inventory" width="100%" />
+
+<img src="desktop-os/public/graphics/flow-nova.svg" alt="flow nova" width="100%" />
+
+<img src="desktop-os/public/graphics/flow-nexus.svg" alt="flow nexus" width="100%" />
+
+<sub>Built from repository code and dependency files, snapshot of 28 Nov 2026.</sub>
 
 -----
 
@@ -63,8 +70,9 @@ I'm a results-driven developer who builds **AI-powered, data-driven applications
 
 - 🪟 **Draggable, focusable windows** with a real taskbar and z-index-correct stacking
 - 🚀 **Live Apps dashboard** — logo tiles that open my deployed apps *embedded live*, right inside the desktop
-- 💬 **AI Assistant** — a rule-based chatbot today, with a documented hook to wire in a real LLM
+- 💬 **AI Assistant** — a Groq-backed proxy with a rule-based fallback
 - 🎮 **5 built-in games** (Snake, Memory Match, Tic-Tac-Toe, 2048, Rock Paper Scissors), each with a "How to play" guide and saved high scores
+- 📊 **Graphs & Flowcharts** window with the SDK graph and architecture diagrams
 - 📌 **Widgets board** (macOS/Windows-11 style) — live clock, calendar, weather, GitHub activity, and achievement stats
 - 🏅 **Certifications gallery** with a lightbox for the real certificate images
 - 🗂️ **Projects window** — every project below, live, with separate "Live" and "Code" links
@@ -100,7 +108,7 @@ Three connected apps on one Supabase backend: an owner dashboard, a customer mar
 
 Fully client-side resume builder powered by **Claude API** and GitHub REST API. Zero backend, zero build step.
 
-- 🧠 Claude API rewrites summaries & bullets
+- 🧠 Claude API rewrite feature (needs a hosted API proxy outside claude.ai)
 - 📊 8-category ATS compatibility scorer
 - 🎯 JD keyword matcher, 5 resume templates
 
@@ -147,13 +155,13 @@ Bridges India's old criminal codes (IPC/CrPC/Evidence Act) and new ones (BNS/BNS
 
 **AWS CloudWatch Anomaly Detection**
 
-Production ML pipeline for detecting suspicious web traffic using dual-model architecture.
+Two-model detection of suspicious web traffic in a CloudWatch dataset.
 
 - 🔍 IsolationForest (unsupervised anomaly detection)
 - 🌲 RandomForest (supervised classification)
-- 🐳 Docker + GitHub Actions CI/CD
+- 🖥️ FastAPI and Streamlit front ends
 
-`Python` `Scikit-learn` `FastAPI` `Streamlit` `Docker`
+`Python` `Scikit-learn` `FastAPI` `Streamlit`
 
 </td>
 <td width="50%" valign="top">
@@ -192,15 +200,17 @@ Draw in the air using hand gestures — Google MediaPipe for millimetric trackin
 
 ### 📄 [Thesis AI](https://kushagra486.github.io/thesis-ai/)
 
-**AI-Powered Publication-Grade Research Paper Generator**
+**AI Research Paper Generator**
 
-Generates publication-grade research papers with Claude AI, deployed as a static site on GitHub Pages.
+Drafts research papers with the Claude API from a static site. Drafts need human fact-checking.
 
 `React` `Claude API` `GitHub Pages`
 
 </td>
 </tr>
 </table>
+
+**More live work:** [Bharat AI Office](https://bharat-ai-office-frontend.vercel.app) · [NØVA](https://nova-eight-liard.vercel.app) · [Sudha Vatika](https://kushagra486.github.io/Sudha-Vatika-/) · [Anvil](https://kushagra486.github.io/anvil/)
 
 **More projects:** [Bharat AI Assistant V1](https://github.com/kushagra486/Bharat-AI-Assistant-V1) · [Supermart Grocery Analytics](https://github.com/kushagra486/supermart-grocery-sales-analytics) · [J.A.R.V.I.S. Agent System](https://github.com/kushagra486/jarvis) · [Expiry Dashboard](https://github.com/kushagra486/Bharat-Inventory) · [GitRep](https://github.com/kushagra486/GitRep) · [Blind Assist Bot](https://github.com/kushagra486/blind-assist-bot) · [GitHub Activity Bot](https://github.com/kushagra486/github-activity-bot)
 
@@ -318,16 +328,9 @@ _Synced automatically from GitHub — 34 public repositories, last synced 2026-1
 
 -----
 
-## 💼 Professional Experience
+## 🧪 Job Simulations (Forage)
 
-|#|Company                 |Programme                              |Date     |Skills                                                         |
-|-|------------------------|---------------------------------------|---------|---------------------------------------------------------------|
-|🏦|**JPMorgan Chase & Co.**|Quantitative Research Job Simulation   |June 2026|Price analysis, commodity contracts, credit risk, FICO scoring |
-|📊|**Quantium**            |Data Analytics Job Simulation          |Feb 2026 |EDA, customer segmentation, 250K+ records, commercial reporting|
-|🔵|**Tata**                |GenAI Powered Data Analytics Simulation|Apr 2026 |Risk profiling, AI delinquency prediction, collections strategy|
-|🔵|**Tata**                |Cybersecurity Analyst Simulation       |Apr 2026 |IAM fundamentals, strategy assessment, custom IAM solutions    |
-|🟢|**Deloitte Australia**  |Data Analytics Job Simulation          |Nov 2025 |Tableau dashboards, Excel analytics, executive presentation    |
-|🟩|**HPE**                 |Software Engineering Job Simulation    |Aug 2026 |RESTful web service proposal & build, data upload, unit tests  |
+Self-paced virtual simulations, not employment: JPMorgan Chase (Quantitative Research), Quantium (Data Analytics), Tata (GenAI Data Analytics; Cybersecurity Analyst), Deloitte Australia (Data Analytics), HPE (Software Engineering).
 
 -----
 
@@ -345,7 +348,7 @@ Real certificate images for these are viewable in the portfolio's [Certification
 |🟠 AWS ML Engineer Associate Curriculum Overview      |AWS Training & Certification|
 |🟠 Foundations of Prompt Engineering                  |AWS Training & Certification|
 
-### 🎓 Other Credentials
+### 🎓 Other Credentials and Forage Simulations
 
 |Certificate                              |Issuer                           |Year|
 |-----------------------------------------|---------------------------------|----|
@@ -363,38 +366,10 @@ Real certificate images for these are viewable in the portfolio's [Certification
 
 -----
 
-## 📊 GitHub Stats
+## 🎯 Current Focus
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=kushagra486&show_icons=true&theme=tokyonight&hide_border=true&bg_color=040810&title_color=00e5ff&icon_color=00ff94&text_color=b8c9db&ring_color=00e5ff&include_all_commits=true&count_private=false" height="175" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kushagra486&layout=compact&theme=tokyonight&hide_border=true&bg_color=040810&title_color=00e5ff&text_color=b8c9db&langs_count=8" height="175" />
-
-<br/>
-
-![GitHub Streak](https://streak-stats.demolab.com?user=kushagra486&theme=tokyonight&hide_border=true&background=040810&ring=00e5ff&fire=00ff94&currStreakLabel=00e5ff&sideLabels=b8c9db&dates=4a6178&sideNums=00e5ff)
-
-<br/>
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=kushagra486&bg_color=040810&color=00e5ff&line=1B6B9A&point=00ff94&area=true&hide_border=true)
-
-</div>
-
------
-
-## 🎯 2026 Goals & Focus Areas
-
-```
-✅  3 AWS Certifications earned (Generative AI, ML Engineering, Prompt Engineering)
-✅  6 Forage job simulations completed (JPMorgan Chase, Quantium, Tata x2, Deloitte, HPE)
-✅  15+ projects deployed, all live and linked from the portfolio
-✅  Kushagra OS — desktop-style portfolio with AI assistant, games, and a live app launcher
-🔄  Building toward AWS ML Engineer Associate certification
-🔄  Wiring a real Groq-backed reply into the portfolio's AI Assistant
-🔄  Exploring RAG pipelines and multi-agent AI architectures
-🎯  Target: AI/ML internship in data science or full-stack AI role
-🎯  Contribute to open-source ML/LLM tooling projects
-```
+- LLM applications, AI agents and retrieval (RAG)
+- Looking for Applied AI / Generative AI internships and entry-level roles
 
 -----
 
@@ -412,7 +387,7 @@ Real certificate images for these are viewable in the portfolio's [Certification
 │   Desktop apps:                                           │
 │   • About Me · Projects · Certifications (with lightbox)  │
 │   • Live Apps dashboard → embeds real deployed apps        │
-│   • AI Assistant (rule-based, Groq hook ready)             │
+│   • AI Assistant (Groq proxy, rule-based fallback)         │
 │   • 5 games with how-to-play guides + saved high scores   │
 │   • Widgets board: clock, calendar, weather, GitHub        │
 │     activity, achievements                                 │
@@ -458,6 +433,6 @@ Real certificate images for these are viewable in the portfolio's [Certification
 **Built with ❤️ and ☕ by [Kushagra Gupta](https://github.com/kushagra486)**
 
 ![Visitors](https://komarev.com/ghpvc/?username=kushagra486&color=00e5ff&style=for-the-badge&label=PROFILE+VISITORS)
-![Last Updated](https://img.shields.io/badge/Last_Updated-August_2026-00e5ff?style=for-the-badge)
+![Last Updated](https://img.shields.io/badge/Last_Updated-November_2026-00e5ff?style=for-the-badge)
 
 </div>

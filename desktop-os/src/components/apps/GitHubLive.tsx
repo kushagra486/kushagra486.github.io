@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { RecentActivity } from '@/components/apps/RecentActivity';
 import { fetchLatestRepos, GitHubRepo } from '@/lib/githubAPI';
 import { computeStats, ContributionDay, formatDay, useContributions } from '@/lib/contributions';
 import { ContributionGraph, ContributionLegend } from '@/components/os/ContributionGraph';
@@ -86,6 +87,8 @@ export function GitHubLive() {
         <p className="text-[13px] text-white/50">Live activity from @{USERNAME}.</p>
       </div>
       <ContributionsPanel />
+      <p className="px-1 text-[11.5px] text-white/40">The contribution graph includes automated commits from my activity bot.</p>
+      <RecentActivity username={USERNAME} />
       <h3 className="px-1 pt-1 text-[13px] font-semibold text-white/50">Recently updated repositories</h3>
       {loading && <p className="px-1 text-sm text-white/60">Loading latest repositories…</p>}
       {error && <p className="px-1 text-sm text-red-300">{error}</p>}

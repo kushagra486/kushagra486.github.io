@@ -13,7 +13,7 @@ export function Projects() {
     <ul className="mx-auto max-w-3xl space-y-3">
       <li className="px-1 pb-1">
         <h2 className="text-[26px] font-bold tracking-tight text-white">Projects</h2>
-        <p className="text-[13px] text-white/50">{projects.length} projects, built and shipped end to end.</p>
+        <p className="text-[13px] text-white/50">{projects.length} projects, with source code and live links where available.</p>
       </li>
       {projects.map((project, index) => (
         <RevealItem

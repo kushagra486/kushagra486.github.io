@@ -1,4 +1,4 @@
-const CACHE = 'kushagra-os-v1';
+const CACHE = 'kushagra-os-v2';
 
 self.addEventListener('install', () => {
   self.skipWaiting();

@@ -1,3 +1,4 @@
+import { Insights } from '@/components/apps/Insights';
 import { AboutMe } from '@/components/apps/AboutMe';
 import { Projects } from '@/components/apps/Projects';
 import { Certifications } from '@/components/apps/Certifications';
@@ -18,6 +19,7 @@ import { Contact } from '@/components/apps/Contact';
 import { SystemPreferences } from '@/components/apps/SystemPreferences';
 import {
   Award,
+  ChartColumn,
   FileText,
   FolderOpen,
   Gamepad2,
@@ -42,6 +44,7 @@ export const APPS = [
   { id: 'resume', title: 'Resume', icon: '📄', appIcon: { Glyph: FileText, gradient: 'from-zinc-100 to-zinc-400 [&>svg]:!text-zinc-700' }, Component: ResumeViewer },
   { id: 'cv', title: 'CV', icon: '📋', appIcon: { Glyph: ScrollText, gradient: 'from-amber-300 to-orange-500' }, Component: CVViewer },
   { id: 'projects', title: 'Projects', icon: '🗂️', appIcon: { Glyph: FolderOpen, gradient: 'from-sky-300 to-sky-600' }, Component: Projects },
+  { id: 'insights', title: 'Graphs & Flowcharts', icon: '📊', appIcon: { Glyph: ChartColumn, gradient: 'from-teal-400 to-cyan-700' }, Component: Insights },
   { id: 'app-dashboard', title: 'Live Apps', icon: '🚀', appIcon: { Glyph: Rocket, gradient: 'from-indigo-400 to-violet-600' }, Component: AppDashboard },
   { id: 'certifications', title: 'Certifications', icon: '🏅', appIcon: { Glyph: Award, gradient: 'from-yellow-300 to-amber-500' }, Component: Certifications },
   { id: 'ai-assistant', title: 'AI Assistant', icon: '💬', appIcon: { Glyph: MessageCircle, gradient: 'from-emerald-400 to-green-600' }, Component: AIAssistant },
