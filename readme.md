@@ -210,7 +210,7 @@ Drafts research papers with the Claude API from a static site. Drafts need human
 </tr>
 </table>
 
-**More live work:** [Bharat AI Office](https://bharat-ai-office-frontend.vercel.app) · [NØVA](https://nova-eight-liard.vercel.app) · [Sudha Vatika](https://kushagra486.github.io/Sudha-Vatika-/) · [Anvil](https://kushagra486.github.io/anvil/)
+**More live work:** [Bharat AI Office](https://bharat-ai-office-frontend.vercel.app) · [NØVA](https://nova-eight-liard.vercel.app) · [NØVA Android APK](https://github.com/kushagra486/andorid-ai-Standby-/releases/latest) · [Sudha Vatika website](https://kushagra486.github.io/Sudha-Vatika-/) · [Sudha Vatika dashboard](https://sudha-vatika.vercel.app) (staff sign-in) · [J.A.R.V.I.S.](https://jarvis-three-sigma.vercel.app) · [Expiry Dashboard](https://kushagra486.github.io/Bharat-Inventory/) · [Anvil](https://kushagra486.github.io/anvil/)
 
 **More projects:** [Bharat AI Assistant V1](https://github.com/kushagra486/Bharat-AI-Assistant-V1) · [Supermart Grocery Analytics](https://github.com/kushagra486/supermart-grocery-sales-analytics) · [J.A.R.V.I.S. Agent System](https://github.com/kushagra486/jarvis) · [Expiry Dashboard](https://github.com/kushagra486/Bharat-Inventory) · [GitRep](https://github.com/kushagra486/GitRep) · [Blind Assist Bot](https://github.com/kushagra486/blind-assist-bot) · [GitHub Activity Bot](https://github.com/kushagra486/github-activity-bot)
 

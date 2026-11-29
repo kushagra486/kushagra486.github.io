@@ -10,7 +10,8 @@ PROJECTS:
 - Nyay Bharat — AI legal intelligence platform, Supabase/pgvector/Groq
 - Bharat AI Office — multi-agent orchestrator with 10 specialist agents, Next.js/Three.js/Supabase
 - NØVA — privacy-aware model routing agent, Next.js/NVIDIA NIM
-- Sudha Vatika — venue website, staff dashboard and Android apps, React/Supabase
+- Sudha Vatika Business Suite — hotel and banquet website, staff dashboard, Android apps and automation, React/Supabase
+- NØVA ZenFone Edition — Android desk companion app, Kotlin
 - Bharat AI Nexus — local-first assistant, FastAPI/Next.js/pgvector/Ollama/Groq
 - Janseva AI — civic platform, Next.js/Supabase/Groq
 - Bharat News AI — live AI news aggregator, Groq Llama 3.3

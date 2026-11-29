@@ -2,6 +2,7 @@ const GRAPHICS = [
   { file: 'sdk-matrix', alt: 'SDKs and services used by each flagship project', width: 760 },
   { file: 'chart-sdks', alt: 'SDKs and frameworks by number of projects', width: 520 },
   { file: 'chart-languages', alt: 'Public repositories by primary language', width: 520 },
+  { file: 'flow-sudha', alt: 'Sudha Vatika business suite flowchart', width: 760 },
   { file: 'flow-inventory', alt: 'Bharat Inventory Manager architecture flowchart', width: 760 },
   { file: 'flow-office', alt: 'Bharat AI Office orchestration flowchart', width: 760 },
   { file: 'flow-nova', alt: 'NØVA routing pipeline flowchart', width: 560 },

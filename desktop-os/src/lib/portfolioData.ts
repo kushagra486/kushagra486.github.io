@@ -38,25 +38,37 @@ export interface LiveApp {
   name: string;
   emoji: string;
   url: string;
+  group: 'sudha' | 'android' | 'web';
+  /** 'apk' downloads a file; 'external' opens in a new tab (sign-in pages). Default opens inside the desktop. */
+  kind?: 'apk' | 'external';
 }
 
-/** Live, embeddable apps shown as launchable tiles in the App Dashboard. */
+/** Live apps and Android downloads shown as launchable tiles in the App Dashboard. */
 export const liveApps: LiveApp[] = [
-  { slug: 'bim-owner', name: 'Bharat Inventory Manager', emoji: '🛒', url: 'https://bharat-inventory-manager.vercel.app' },
-  { slug: 'bim-shop', name: 'Bharat Store', emoji: '🛍️', url: 'https://bharat-inventory-manager.vercel.app/shop' },
-  { slug: 'bim-delivery', name: 'Bharat Door Droppers', emoji: '🛵', url: 'https://bharat-inventory-manager.vercel.app/delivery' },
-  { slug: 'resumeai', name: 'ResumeAI', emoji: '🤖', url: 'https://kushagra486.github.io/resumeai/' },
-  { slug: 'nyaya-agent', name: 'Nyay Bharat', emoji: '⚖️', url: 'https://nyaya-agent-git-main-kushagra486s-projects.vercel.app' },
-  { slug: 'bharat-news-ai', name: 'Bharat News AI', emoji: '📰', url: 'https://kushagra486.github.io/bharat-news-ai/' },
-  { slug: 'thesis-ai', name: 'Thesis AI', emoji: '📄', url: 'https://kushagra486.github.io/thesis-ai/' },
-  { slug: 'sentient-lens', name: 'SENTIENT LENS', emoji: '👁️', url: 'https://kushagra486.github.io/sentient-lens/' },
-  { slug: 'neon-air-draw', name: 'Neon Air Draw', emoji: '🖐️', url: 'https://kushagra486.github.io/neon-air-paint-/' },
-  { slug: 'anvil', name: 'Anvil', emoji: '⚒️', url: 'https://kushagra486.github.io/anvil/' },
-  { slug: 'nova', name: 'NØVA', emoji: '🧠', url: 'https://nova-eight-liard.vercel.app' },
-  { slug: 'sudha-vatika-site', name: 'Sudha Vatika', emoji: '🏡', url: 'https://kushagra486.github.io/Sudha-Vatika-/' },
-  { slug: 'bharat-ai-office', name: 'Bharat AI Office', emoji: '🏢', url: 'https://bharat-ai-office-frontend.vercel.app' },
-  { slug: 'smart-budget-assistant', name: 'Smart Budget Assistant', emoji: '💰', url: 'https://app-7xilyrtwp9fl.appmedo.com/' },
-  { slug: 'bharat-news-ai-demo', name: 'BharatNews.ai Demo', emoji: '📰', url: 'https://kushagra486.github.io/news-demo-ai/' },
+  { slug: 'sudha-vatika-site', name: 'Sudha Vatika Website', emoji: '🏡', url: 'https://kushagra486.github.io/Sudha-Vatika-/', group: 'sudha' },
+  { slug: 'sudha-vatika-enquiry', name: 'Booking Enquiry', emoji: '📝', url: 'https://kushagra486.github.io/Sudha-Vatika-/enquiry.html', group: 'sudha' },
+  { slug: 'sudha-vatika-dashboard', name: 'Staff Dashboard (sign-in)', emoji: '📊', url: 'https://sudha-vatika.vercel.app', group: 'sudha', kind: 'external' },
+  { slug: 'sudha-website-apk', name: 'Website App (APK)', emoji: '📲', url: 'https://kushagra486.github.io/Sudha-Vatika-/downloads/apps/Sudha-Vatika-Website.apk', group: 'sudha', kind: 'apk' },
+  { slug: 'sudha-dashboard-apk', name: 'Dashboard App (APK)', emoji: '📲', url: 'https://kushagra486.github.io/Sudha-Vatika-/downloads/apps/Sudha-Vatika-Dashboard.apk', group: 'sudha', kind: 'apk' },
+  { slug: 'nova', name: 'NØVA Web', emoji: '🧠', url: 'https://nova-eight-liard.vercel.app', group: 'web' },
+  { slug: 'nova-apk', name: 'NØVA Android (APK)', emoji: '🤖', url: 'https://github.com/kushagra486/andorid-ai-Standby-/releases/download/v1.0.2/NOVA-v1.0.2.apk', group: 'android', kind: 'apk' },
+  { slug: 'bim-owner', name: 'Bharat Inventory Manager', emoji: '🛒', url: 'https://bharat-inventory-manager.vercel.app', group: 'web' },
+  { slug: 'bim-shop', name: 'Bharat Store', emoji: '🛍️', url: 'https://bharat-inventory-manager.vercel.app/shop', group: 'web' },
+  { slug: 'bim-delivery', name: 'Bharat Door Droppers', emoji: '🛵', url: 'https://bharat-inventory-manager.vercel.app/delivery', group: 'web' },
+  { slug: 'bharat-ai-office', name: 'Bharat AI Office', emoji: '🏢', url: 'https://bharat-ai-office-frontend.vercel.app', group: 'web' },
+  { slug: 'nyaya-agent', name: 'Nyay Bharat', emoji: '⚖️', url: 'https://nyaya-agent-git-main-kushagra486s-projects.vercel.app', group: 'web' },
+  { slug: 'jarvis', name: 'J.A.R.V.I.S.', emoji: '🎙️', url: 'https://jarvis-three-sigma.vercel.app', group: 'web' },
+  { slug: 'bharat-ai-assistant', name: 'Bharat AI Assistant', emoji: '💬', url: 'https://bharat-ai-v1.vercel.app', group: 'web' },
+  { slug: 'expiry-dashboard', name: 'Expiry Dashboard', emoji: '⏰', url: 'https://kushagra486.github.io/Bharat-Inventory/', group: 'web' },
+  { slug: 'data-detective', name: 'Certificate Portal', emoji: '🎓', url: 'https://kushagra486.github.io/data-detective-Reimagine/', group: 'web' },
+  { slug: 'resumeai', name: 'ResumeAI', emoji: '🤖', url: 'https://kushagra486.github.io/resumeai/', group: 'web' },
+  { slug: 'bharat-news-ai', name: 'Bharat News AI', emoji: '📰', url: 'https://kushagra486.github.io/bharat-news-ai/', group: 'web' },
+  { slug: 'thesis-ai', name: 'Thesis AI', emoji: '📄', url: 'https://kushagra486.github.io/thesis-ai/', group: 'web' },
+  { slug: 'sentient-lens', name: 'SENTIENT LENS', emoji: '👁️', url: 'https://kushagra486.github.io/sentient-lens/', group: 'web' },
+  { slug: 'neon-air-draw', name: 'Neon Air Draw', emoji: '🖐️', url: 'https://kushagra486.github.io/neon-air-paint-/', group: 'web' },
+  { slug: 'anvil', name: 'Anvil', emoji: '⚒️', url: 'https://kushagra486.github.io/anvil/', group: 'web' },
+  { slug: 'smart-budget-assistant', name: 'Smart Budget Assistant', emoji: '💰', url: 'https://app-7xilyrtwp9fl.appmedo.com/', group: 'web' },
+  { slug: 'bharat-news-ai-demo', name: 'BharatNews.ai Demo', emoji: '📰', url: 'https://kushagra486.github.io/news-demo-ai/', group: 'web' },
 ];
 
 export const skills = {
@@ -100,6 +112,21 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+  {
+    slug: 'sudha-vatika',
+    emoji: '🏡',
+    name: 'Sudha Vatika Business Suite',
+    tagline: 'Hotel & Banquet Website, Staff Dashboard, Apps & Automation',
+    description: [
+      'One connected setup for a Prayagraj banquet and guest-house venue: public website, staff dashboard, two Android apps and a Supabase backend.',
+      'Website enquiries become leads in the dashboard, which covers follow-ups, bookings, payments, room stays and reports in English or Hindi',
+      'AI assistant with rule-based fallback prepares replies and entries for staff to confirm; WhatsApp and call-capture hooks are built and need provider setup',
+      'Row-Level Security, database-level double-booking protection and GitHub Actions builds for the apps and website',
+    ],
+    stack: ['TypeScript', 'React', 'Supabase', 'Edge Functions', 'Capacitor', 'GitHub Actions'],
+    url: 'https://kushagra486.github.io/Sudha-Vatika-/',
+    repoUrl: 'https://github.com/kushagra486/Sudha-Vatika-',
+  },
   {
     slug: 'bharat-inventory-manager',
     emoji: '🛒',
@@ -185,18 +212,18 @@ export const projects: Project[] = [
     repoUrl: 'https://github.com/kushagra486/Nova',
   },
   {
-    slug: 'sudha-vatika',
-    emoji: '🏡',
-    name: 'Sudha Vatika',
-    tagline: 'Venue Website, Staff Dashboard & Android Apps',
+    slug: 'nova-zenfone',
+    emoji: '🤖',
+    name: 'NØVA ZenFone Edition',
+    tagline: 'Android Desk Companion & StandBy Smart Display',
     description: [
-      'A public website for a Prayagraj banquet venue, connected to a sign-in-protected staff dashboard.',
-      'Website enquiries become leads and trigger email alerts through Supabase Edge Functions',
-      'Android wrapper apps built with GitHub Actions',
+      'A Kotlin app that turns an old phone into a desk companion with an animated pet, clocks, widgets and a photo frame.',
+      'Touch-to-talk assistant with offline commands and optional cloud AI through a Cloudflare Worker',
+      'APK releases published on GitHub, with unit tests run in GitHub Actions',
     ],
-    stack: ['React', 'Vite', 'TypeScript', 'Supabase', 'GitHub Actions'],
-    url: 'https://kushagra486.github.io/Sudha-Vatika-/',
-    repoUrl: 'https://github.com/kushagra486/Sudha-Vatika-',
+    stack: ['Kotlin', 'Android', 'Cloudflare Workers', 'GitHub Actions'],
+    url: 'https://github.com/kushagra486/andorid-ai-Standby-/releases/latest',
+    repoUrl: 'https://github.com/kushagra486/andorid-ai-Standby-',
   },
   {
     slug: 'bharat-ai-nexus',

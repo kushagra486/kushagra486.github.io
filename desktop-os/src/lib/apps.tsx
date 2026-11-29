@@ -55,7 +55,7 @@ export const APPS = [
   { id: 'games', title: 'Games', icon: '🎮', appIcon: { Glyph: Gamepad2, gradient: 'from-pink-400 to-rose-600' }, Component: Games },
   { id: 'ai-mantram', title: 'AI Mantram Console', icon: '🖥️', appIcon: { Glyph: Terminal, gradient: 'from-zinc-700 to-zinc-900' }, Component: AIMantram },
   { id: 'neon-air-draw', title: 'Neon Air Draw Ultra PRO', icon: '🎨', appIcon: { Glyph: Palette, gradient: 'from-orange-400 via-pink-500 to-purple-600' }, Component: NeonAirDraw },
-  { id: 'sudha-vatika', title: 'Sudha Vatika Dashboard', icon: '🏡', appIcon: { Glyph: Trees, gradient: 'from-lime-400 to-emerald-600' }, Component: SudhaVatika },
+  { id: 'sudha-vatika', title: 'Sudha Vatika Suite', icon: '🏡', appIcon: { Glyph: Trees, gradient: 'from-lime-400 to-emerald-600' }, Component: SudhaVatika },
   { id: 'github-live', title: 'Live GitHub Feed', icon: '🐙', appIcon: { Glyph: GitBranch, gradient: 'from-neutral-600 to-neutral-900' }, Component: GitHubLive },
   { id: 'system-preferences', title: 'System Preferences', icon: '⚙️', appIcon: { Glyph: Settings, gradient: 'from-zinc-400 to-zinc-600' }, Component: SystemPreferences },
 ] as const;

@@ -6,7 +6,7 @@ export function CVViewer() {
       title="CV"
       fileUrl="/resume/Kushagra_Gupta_CV.pdf"
       fileName="Kushagra_Gupta_CV.pdf"
-      fileSizeLabel="6 pages"
+      fileSizeLabel="7 pages"
       description="Full CV with SDK graphs, architecture flowcharts, internship and projects."
     />
   );
