@@ -221,11 +221,13 @@ See all of these live, with working "Live" and "Code" links, in the [Projects wi
 ## 📦 All Public Repositories (auto-synced)
 
 <!-- AUTO-REPOS:START -->
-_Synced automatically from GitHub — 34 public repositories, last synced 2026-12-08 14:37 UTC._
+_Synced automatically from GitHub — 34 public repositories, last synced 2026-12-09 16:57 UTC._
 
 | Repo | Description | Language | Stars | Last Push |
 |---|---|---|---|---|
-| [github-activity-bot](https://github.com/kushagra486/github-activity-bot) | 🤖 Automated daily GitHub activity bot — commits, README updates, issue rotation & repo starring | — | 1 | 2026-12-08 |
+| [raspberrypi-dashboard-server](https://github.com/kushagra486/raspberrypi-dashboard-server) | — | HTML | 0 | 2026-12-09 |
+| [andorid-ai-Standby-](https://github.com/kushagra486/andorid-ai-Standby-) | — | Kotlin | 0 | 2026-12-09 |
+| [github-activity-bot](https://github.com/kushagra486/github-activity-bot) | 🤖 Automated daily GitHub activity bot — commits, README updates, issue rotation & repo starring | — | 1 | 2026-12-09 |
 | [picxora.ai](https://github.com/kushagra486/picxora.ai) | ai content creator tool with claude code | Python | 0 | 2026-11-28 |
 | [blind-assist-bot](https://github.com/kushagra486/blind-assist-bot) | A self-moving blind assist bot using Arduino Uno with ultrasonic sensors for obstacle detection and autonomous navigation | C++ | 0 | 2026-11-28 |
 | [supermart-grocery-sales-analytics](https://github.com/kushagra486/supermart-grocery-sales-analytics) | — | Python | 1 | 2026-11-28 |
@@ -254,8 +256,6 @@ _Synced automatically from GitHub — 34 public repositories, last synced 2026-1
 | [Janseva-Ai](https://github.com/kushagra486/Janseva-Ai) | — | TypeScript | 0 | 2026-11-28 |
 | [SWYNEX-AI-Problem-Design](https://github.com/kushagra486/SWYNEX-AI-Problem-Design) | — | — | 0 | 2026-11-28 |
 | [data-detective-Reimagine](https://github.com/kushagra486/data-detective-Reimagine) | — | JavaScript | 0 | 2026-11-28 |
-| [andorid-ai-Standby-](https://github.com/kushagra486/andorid-ai-Standby-) | — | Kotlin | 0 | 2026-11-28 |
-| [raspberrypi-dashboard-server](https://github.com/kushagra486/raspberrypi-dashboard-server) | — | HTML | 0 | 2026-11-28 |
 | [SENSEX-AI-](https://github.com/kushagra486/SENSEX-AI-) | — | Python | 0 | 2026-11-28 |
 | [Sudha-Vatika-](https://github.com/kushagra486/Sudha-Vatika-) | — | TypeScript | 1 | 2026-11-28 |
 | [claude-ai-skills](https://github.com/kushagra486/claude-ai-skills) | — | Python | 0 | 2026-11-28 |
