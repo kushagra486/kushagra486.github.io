@@ -221,13 +221,13 @@ See all of these live, with working "Live" and "Code" links, in the [Projects wi
 ## 📦 All Public Repositories (auto-synced)
 
 <!-- AUTO-REPOS:START -->
-_Synced automatically from GitHub — 34 public repositories, last synced 2026-12-09 16:57 UTC._
+_Synced automatically from GitHub — 34 public repositories, last synced 2026-12-10 18:29 UTC._
 
 | Repo | Description | Language | Stars | Last Push |
 |---|---|---|---|---|
-| [raspberrypi-dashboard-server](https://github.com/kushagra486/raspberrypi-dashboard-server) | — | HTML | 0 | 2026-12-09 |
-| [andorid-ai-Standby-](https://github.com/kushagra486/andorid-ai-Standby-) | — | Kotlin | 0 | 2026-12-09 |
-| [github-activity-bot](https://github.com/kushagra486/github-activity-bot) | 🤖 Automated daily GitHub activity bot — commits, README updates, issue rotation & repo starring | — | 1 | 2026-12-09 |
+| [raspberrypi-dashboard-server](https://github.com/kushagra486/raspberrypi-dashboard-server) | — | Python | 0 | 2026-12-10 |
+| [github-activity-bot](https://github.com/kushagra486/github-activity-bot) | 🤖 Automated daily GitHub activity bot — commits, README updates, issue rotation & repo starring | — | 1 | 2026-12-10 |
+| [andorid-ai-Standby-](https://github.com/kushagra486/andorid-ai-Standby-) | — | Kotlin | 0 | 2026-12-10 |
 | [picxora.ai](https://github.com/kushagra486/picxora.ai) | ai content creator tool with claude code | Python | 0 | 2026-11-28 |
 | [blind-assist-bot](https://github.com/kushagra486/blind-assist-bot) | A self-moving blind assist bot using Arduino Uno with ultrasonic sensors for obstacle detection and autonomous navigation | C++ | 0 | 2026-11-28 |
 | [supermart-grocery-sales-analytics](https://github.com/kushagra486/supermart-grocery-sales-analytics) | — | Python | 1 | 2026-11-28 |
