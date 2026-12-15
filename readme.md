@@ -221,11 +221,17 @@ See all of these live, with working "Live" and "Code" links, in the [Projects wi
 ## 📦 All Public Repositories (auto-synced)
 
 <!-- AUTO-REPOS:START -->
-_Synced automatically from GitHub — 34 public repositories, last synced 2026-12-14 19:33 UTC._
+_Synced automatically from GitHub — 35 public repositories, last synced 2026-12-15 23:23 UTC._
 
 | Repo | Description | Language | Stars | Last Push |
 |---|---|---|---|---|
-| [github-activity-bot](https://github.com/kushagra486/github-activity-bot) | 🤖 Automated daily GitHub activity bot — commits, README updates, issue rotation & repo starring | — | 1 | 2026-12-14 |
+| [HELM](https://github.com/kushagra486/HELM) | — | TypeScript | 0 | 2026-12-15 |
+| [Nova](https://github.com/kushagra486/Nova) | — | TypeScript | 0 | 2026-12-15 |
+| [Bharat-Inventory-Manager-](https://github.com/kushagra486/Bharat-Inventory-Manager-) | — | TypeScript | 0 | 2026-12-15 |
+| [BharatAi-office](https://github.com/kushagra486/BharatAi-office) | — | TypeScript | 0 | 2026-12-15 |
+| [nyaya-agent](https://github.com/kushagra486/nyaya-agent) | Open-source legal intelligence tools for the Indian IPC/CrPC/Evidence Act to BNS/BNSS/BSA transition. Zero-cost stack: Vite+React, Supabase pgvector, Groq. | HTML | 0 | 2026-12-15 |
+| [jarvis](https://github.com/kushagra486/jarvis) | — | HTML | 0 | 2026-12-15 |
+| [github-activity-bot](https://github.com/kushagra486/github-activity-bot) | 🤖 Automated daily GitHub activity bot — commits, README updates, issue rotation & repo starring | — | 1 | 2026-12-15 |
 | [raspberrypi-dashboard-server](https://github.com/kushagra486/raspberrypi-dashboard-server) | — | Python | 0 | 2026-12-10 |
 | [andorid-ai-Standby-](https://github.com/kushagra486/andorid-ai-Standby-) | — | Kotlin | 0 | 2026-12-10 |
 | [picxora.ai](https://github.com/kushagra486/picxora.ai) | ai content creator tool with claude code | Python | 0 | 2026-11-28 |
@@ -237,20 +243,15 @@ _Synced automatically from GitHub — 34 public repositories, last synced 2026-1
 | [resumeai](https://github.com/kushagra486/resumeai) | — | JavaScript | 1 | 2026-11-28 |
 | [thesis-ai](https://github.com/kushagra486/thesis-ai) | — | HTML | 0 | 2026-11-28 |
 | [neon-air-paint-](https://github.com/kushagra486/neon-air-paint-) | Neon Air Draw Ultra PRO is an AI-powered creative suite that transforms your webcam into a high-fidelity 3D air-brush. Using MediaPipe hand-tracking, it eliminates the need for a mouse or keyboard, allowing you to paint glowing neon art in mid-air via intuitive gestures. | HTML | 1 | 2026-11-28 |
-| [jarvis](https://github.com/kushagra486/jarvis) | — | HTML | 0 | 2026-11-28 |
 | [sentient-lens](https://github.com/kushagra486/sentient-lens) | — | HTML | 1 | 2026-11-28 |
 | [GitRep](https://github.com/kushagra486/GitRep) | AI-powered GitHub scraper and repository discovery engine — semantic search, health scoring, Groq AI chat | TypeScript | 0 | 2026-11-28 |
 | [Bharat-Inventory](https://github.com/kushagra486/Bharat-Inventory) | — | HTML | 0 | 2026-11-28 |
 | [Friday-Desk-assistant](https://github.com/kushagra486/Friday-Desk-assistant) | — | C++ | 0 | 2026-11-28 |
 | [anvil](https://github.com/kushagra486/anvil) | — | JavaScript | 0 | 2026-11-28 |
-| [Bharat-Inventory-Manager-](https://github.com/kushagra486/Bharat-Inventory-Manager-) | — | TypeScript | 0 | 2026-11-28 |
 | [Bharat-AI-Assistant-V1](https://github.com/kushagra486/Bharat-AI-Assistant-V1) | 🇮🇳 Bharat AI Assistant V1 — A lightweight AI chatbot powered by OpenRouter LLMs and deployed on Vercel for fast web-based AI interaction. | JavaScript | 1 | 2026-11-28 |
 | [bharat-news-ai](https://github.com/kushagra486/bharat-news-ai) | Bharat News AI — Live AI-powered daily news intelligence with Groq, 4 news sources, Instagram-style UI | HTML | 1 | 2026-11-28 |
 | [news-demo-ai](https://github.com/kushagra486/news-demo-ai) | BharatNews.ai — Live AI-Powered News Intelligence for India. Demo version. | HTML | 0 | 2026-11-28 |
-| [nyaya-agent](https://github.com/kushagra486/nyaya-agent) | Open-source legal intelligence tools for the Indian IPC/CrPC/Evidence Act to BNS/BNSS/BSA transition. Zero-cost stack: Vite+React, Supabase pgvector, Groq. | HTML | 0 | 2026-11-28 |
 | [Smart-Budget-Assistant](https://github.com/kushagra486/Smart-Budget-Assistant) | — | TypeScript | 1 | 2026-11-28 |
-| [Nova](https://github.com/kushagra486/Nova) | — | TypeScript | 0 | 2026-11-28 |
-| [BharatAi-office](https://github.com/kushagra486/BharatAi-office) | — | TypeScript | 0 | 2026-11-28 |
 | [BharatUi-Ux-Canvas](https://github.com/kushagra486/BharatUi-Ux-Canvas) | — | — | 0 | 2026-11-28 |
 | [SWYNEX-Intelligent-Feature](https://github.com/kushagra486/SWYNEX-Intelligent-Feature) | — | Python | 0 | 2026-11-28 |
 | [Janseva-Ai](https://github.com/kushagra486/Janseva-Ai) | — | TypeScript | 0 | 2026-11-28 |
