@@ -1,3 +1,5 @@
+const { trackChat, reportError } = require('./_helm-report');
+
 const ALLOWED_ORIGINS = new Set([
   'https://kushagra486.github.io',
   'http://localhost:3000',
@@ -92,7 +94,7 @@ JOB DESCRIPTION:
 ${jobDescription}`;
 
   try {
-    const groqRes = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+    const groqRes = await trackChat('groq', 'llama-3.3-70b-versatile', 'GROQ_API_KEY', () => fetch('https://api.groq.com/openai/v1/chat/completions', {
       method: 'POST',
       headers: {
         Authorization: `Bearer ${apiKey}`,
@@ -104,7 +106,7 @@ ${jobDescription}`;
         temperature: 0.4,
         max_tokens: 400,
       }),
-    });
+    }));
 
     if (!groqRes.ok) {
       const detail = await groqRes.text();
@@ -121,6 +123,7 @@ ${jobDescription}`;
 
     res.status(200).json({ analysis });
   } catch (err) {
+    await reportError(err, { route: '/api/match' });
     res.status(500).json({ error: 'Unexpected server error', detail: String(err) });
   }
 };
