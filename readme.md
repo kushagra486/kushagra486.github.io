@@ -221,12 +221,12 @@ See all of these live, with working "Live" and "Code" links, in the [Projects wi
 ## 📦 All Public Repositories (auto-synced)
 
 <!-- AUTO-REPOS:START -->
-_Synced automatically from GitHub — 35 public repositories, last synced 2026-12-23 10:21 UTC._
+_Synced automatically from GitHub — 35 public repositories, last synced 2026-12-24 10:36 UTC._
 
 | Repo | Description | Language | Stars | Last Push |
 |---|---|---|---|---|
-| [BharatAi-office](https://github.com/kushagra486/BharatAi-office) | — | TypeScript | 0 | 2026-12-23 |
-| [github-activity-bot](https://github.com/kushagra486/github-activity-bot) | 🤖 Automated daily GitHub activity bot — commits, README updates, issue rotation & repo starring | — | 1 | 2026-12-22 |
+| [BharatAi-office](https://github.com/kushagra486/BharatAi-office) | — | TypeScript | 0 | 2026-12-24 |
+| [github-activity-bot](https://github.com/kushagra486/github-activity-bot) | 🤖 Automated daily GitHub activity bot — commits, README updates, issue rotation & repo starring | — | 1 | 2026-12-23 |
 | [Nova](https://github.com/kushagra486/Nova) | — | TypeScript | 0 | 2026-12-21 |
 | [Bharat-Inventory-Manager-](https://github.com/kushagra486/Bharat-Inventory-Manager-) | — | TypeScript | 0 | 2026-12-21 |
 | [nyaya-agent](https://github.com/kushagra486/nyaya-agent) | Open-source legal intelligence tools for the Indian IPC/CrPC/Evidence Act to BNS/BNSS/BSA transition. Zero-cost stack: Vite+React, Supabase pgvector, Groq. | HTML | 0 | 2026-12-21 |
